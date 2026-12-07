@@ -1,0 +1,12 @@
+sys.executable=<lab-root>/.venv/bin/python; Python=3.12.14
+boto3=1.44.7
+Docker=disponible
+LocalStack=2026.10.8 edition=pro persistence=disabled
+STS Account=000000000000
+un repositorio privado adyacente: estado git sin cambios durante preflight; entradas preexistentes=60 (solo lectura)
+SUBIDA S3 Bucket=fundamento-lab-docs Key=incoming/lambda-demo.pdf
+Esperando log del procesamiento Lambda (máximo 30 segundos)...
+LAMBDA LOG: {"attempt_id": "f2760aa4-c635-4f27-8c9d-ec3a292423f7", "bucket": "fundamento-lab-docs", "event_id": "b6970eb0-8aa7-4365-b52b-76788edc95ec", "key": "incoming/lambda-demo.pdf", "status": "processing_started"}
+LAMBDA LOG: {"attempt_id": "f2760aa4-c635-4f27-8c9d-ec3a292423f7", "bucket": "fundamento-lab-docs", "event_id": "b6970eb0-8aa7-4365-b52b-76788edc95ec", "key": "incoming/lambda-demo.pdf", "sha256": "1c3403198affdb3b8ebacca9045298128dbe5cc975b5ecdbdc60246c1f286c6e", "size_bytes": 139}
+SQS visible=0 in-flight=0
+Si el handler termina bien, Event Source Mapping confirma el mensaje automáticamente.

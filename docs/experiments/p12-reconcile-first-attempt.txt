@@ -1,0 +1,6 @@
+Comando: .venv/bin/python -m scripts.reconcile
+Resultado: FAIL (primera ejecución, antes del manejo de atributo no soportado)
+Preflight: PASS; cuenta LocalStack 000000000000
+Error: ERROR reconcile: InvalidAttributeName
+Observación: LocalStack 2026.10.8 rechazó ApproximateAgeOfOldestMessage. P12 ahora lo informa
+como null y conserva contadores visibles/in-flight. No se convierte la ausencia en cero.

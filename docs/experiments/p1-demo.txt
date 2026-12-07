@@ -1,0 +1,61 @@
+sys.executable=<lab-root>/.venv/bin/python; Python=3.12.14
+boto3=1.44.7
+Docker=disponible
+LocalStack=2026.10.8 edition=pro persistence=disabled
+STS Account=000000000000
+un repositorio privado adyacente: estado git sin cambios durante preflight; entradas preexistentes=60 (solo lectura)
+{
+  "Bucket": "fundamento-lab-docs",
+  "Filename": "documento.pdf",
+  "Key": "incoming/contrato_000001.pdf",
+  "sha256_source": "1c3403198affdb3b8ebacca9045298128dbe5cc975b5ecdbdc60246c1f286c6e",
+  "sha256_download": "1c3403198affdb3b8ebacca9045298128dbe5cc975b5ecdbdc60246c1f286c6e",
+  "recreate_status": 200,
+  "objects": [
+    {
+      "Key": "incoming/contrato_000001.pdf",
+      "LastModified": "2026-11-20 15:08:56+00:00",
+      "ETag": "\"83721b9a6f5d57725e2d202a29e46beb\"",
+      "ChecksumAlgorithm": [
+        "CRC32"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 139,
+      "StorageClass": "STANDARD"
+    }
+  ],
+  "metadata": {
+    "synthetic": "true",
+    "parseable": "false"
+  },
+  "main_versioning": "Disabled",
+  "missing": "NoSuchKey: Bucket=fundamento-lab-docs Key=missing/not-present.pdf",
+  "FT-010": {
+    "client_region": "eu-west-1",
+    "bucket_location": null,
+    "head_status": 200
+  },
+  "versions": {
+    "Bucket": "fundamento-lab-versioning-demo",
+    "Key": "incoming/contrato_000001.pdf",
+    "items": [
+      {
+        "VersionId": "AaH5gOWXjsUfSAXzBhd6S6_0Q65EX0yM",
+        "ETag": "\"87764b0c44249451b51ebb1b1cd48358\"",
+        "SHA-256": "1f2752efe7009bf8def46ab9b0fc4e58b9a13c9958996d9977e39433646c6291"
+      },
+      {
+        "VersionId": "AaH5gOWY3tIUa33Bi81f9yqjO2iOzeVU",
+        "ETag": "\"b9a3fe8337a1598c48422c0e25645161\"",
+        "SHA-256": "bdf46a047c965157071eb658718022203f3e718702891bdffd5328da5135c1ce"
+      }
+    ]
+  },
+  "multipart": {
+    "Bucket": "fundamento-lab-docs",
+    "Key": "multipart/synthetic.bin",
+    "Size": 5242893,
+    "ETag": "\"8a89a9e600d47453d5ed54308e057d34-2\"",
+    "SHA-256": "5d9a845932fce4a4a2beb704827acacaaaa28fefc2bd2be77c47fd96c4604033"
+  }
+}

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+.coverage
+*.egg-info/
+.env.*
+!.env.example
+/.aws/
+/Oscar_Curto_-AI_Engineer.pdf

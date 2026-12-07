@@ -1,0 +1,11 @@
+Comandos:
+.venv/bin/ruff check src scripts tests lambda
+.venv/bin/ruff format --check src scripts tests lambda
+.venv/bin/python -m pytest -m 'not integration' -q
+.venv/bin/python -m pytest -q
+
+Resultados:
+All checks passed!
+40 files already formatted
+31 passed, 5 deselected in 0.91s
+36 passed in 1.38s

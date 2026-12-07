@@ -1,0 +1,28 @@
+$ .venv/bin/ruff check .
+All checks passed!
+
+$ .venv/bin/ruff format --check .
+49 files already formatted
+
+$ .venv/bin/pytest -q
+54 passed in 5.65s
+
+$ .venv/bin/python -m scripts.preflight
+sys.executable=<lab-root>/.venv/bin/python; Python=3.12.14
+boto3=1.44.7
+Docker=disponible
+LocalStack=2026.10.8 edition=pro persistence=disabled
+STS Account=000000000000
+un repositorio privado adyacente: estado git sin cambios durante preflight; entradas preexistentes=61 (solo lectura)
+
+$ .venv/bin/python -m scripts.bootstrap
+PASS; preflight validado; recursos principales y P8 reutilizados sin borrar datos ni enviar
+mensajes. La lectura de solo lectura reportó 20 mensajes en la DLQ principal y 0 visibles /
+1 in-flight en la cola principal. Estado final P8 consultado después: cola 0 visibles /
+0 in-flight; DLQ 8; mapping Enabled, MaximumConcurrency=2.
+
+Nota: el comando de p8_demo finalizó inicialmente con TimeoutError tras 900 s de drenado,
+con 77 mensajes todavía visibles. El mapping continuó habilitado; la observación posterior
+confirmó cola vacía y lectura consistente del ledger con COMPLETED=1000/1000. Por ello se
+amplió el timeout predeterminado de la demo a 1200 s. El outage de 300 s terminó con 1000
+visibles, 0 in-flight y DLQ estable en 8.

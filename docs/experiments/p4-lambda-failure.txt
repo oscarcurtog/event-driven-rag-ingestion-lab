@@ -1,0 +1,14 @@
+sys.executable=<lab-root>/.venv/bin/python; Python=3.12.14
+boto3=1.44.7
+Docker=disponible
+LocalStack=2026.10.8 edition=pro persistence=disabled
+STS Account=000000000000
+un repositorio privado adyacente: estado git sin cambios durante preflight; entradas preexistentes=60 (solo lectura)
+FAILURE INJECTION MessageId=cfad08d2-a66a-4981-a8a7-0e35f412b5db Bucket=fundamento-lab-docs Key=incoming/failure-probe-176338fe03b3486daf6085007b4e1fad.pdf
+La Key no existe en S3: el handler debe registrar NoSuchKey y relanzar la excepción.
+LAMBDA FAILURE LOG: {"attempt_id": "7aa60d2d-03bb-4de3-86bb-254981fea2b2", "bucket": "fundamento-lab-docs", "error": "An error occurred (NoSuchKey) when calling the GetObject operation: The specified key does not exist.", "error_type": "NoSuchKey", "event_id": "cfad08d2-a66a-4981-a8a7-0e35f412b5db", "key": "incoming/failure-probe-176338fe03b3486daf6085007b4e1fad.pdf", "status": "processing_failed"}
+Event Source Mapping pausado tras observar el fallo; el mensaje no fue borrado.
+Esperando VisibilityTimeout=30s para que SQS vuelva a mostrar el mensaje...
+REDELIVERY MessageId=cfad08d2-a66a-4981-a8a7-0e35f412b5db ApproximateReceiveCount=2
+SQS lo ocultó al recibirlo de nuevo; esta lectura manual confirma la reentrega.
+Mensaje de prueba eliminado con su ReceiptHandle; Event Source Mapping reactivado.

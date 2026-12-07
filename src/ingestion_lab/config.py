@@ -1,0 +1,50 @@
+"""Nombres de spec §4; ninguna credencial se carga del entorno."""
+
+import os
+
+ENDPOINT_URL = os.environ.get("LAB_ENDPOINT_URL", "http://localhost:4566")
+REGION = "us-east-1"
+ACCESS_KEY = "test"
+SECRET_KEY = "test"
+SESSION_TOKEN = "test"
+LOCALSTACK_ACCOUNT_ID = "000000000000"
+ALLOWED_AUTHORITIES = {"localhost:4566", "127.0.0.1:4566", "localhost.localstack.cloud:4566"}
+BUCKET = "fundamento-lab-docs"
+VERSIONING_BUCKET = "fundamento-lab-versioning-demo"
+INCOMING_PREFIX = "incoming/"
+PROCESSED_PREFIX = "processed/"
+DOCUMENT_KEY = INCOMING_PREFIX + "contrato_000001.pdf"
+QUEUE = "fundamento-lab-ingestion-queue"
+DLQ = "fundamento-lab-ingestion-dlq"
+WORKER = "fundamento-lab-ingestion-worker"
+LAMBDA_TIMEOUT_SECONDS = 5
+SQS_VISIBILITY_TIMEOUT_SECONDS = 30
+SQS_BATCH_SIZE = 1
+DLQ_MAX_RECEIVE_COUNT = 3
+LEDGER = "fundamento-lab-ingestion-state"
+PIPELINE_VERSION = "emb-v1"
+LEDGER_LEASE_SECONDS = 20
+EMBEDDING_QUOTA_TABLE = "fundamento-lab-embedding-quota"
+CIRCUIT_BREAKER_TABLE = "fundamento-lab-embedding-circuit-breakers"
+P8_BUCKET = "fundamento-lab-p8-docs"
+P8_QUEUE = "fundamento-lab-p8-ingestion-queue"
+P8_DLQ = "fundamento-lab-p8-ingestion-dlq"
+P8_WORKER = "fundamento-lab-p8-ingestion-worker"
+P9_BUCKET = "fundamento-lab-p9-docs"
+P9_QUEUE = "fundamento-lab-p9-ingestion-queue"
+P9_WORKER = "fundamento-lab-p9-ingestion-worker"
+P11_BUCKET = "fundamento-lab-p11-docs"
+P11_QUEUE = "fundamento-lab-p11-ingestion-queue"
+P11_DLQ = "fundamento-lab-p11-ingestion-dlq"
+P11_WORKER = "fundamento-lab-p11-ingestion-worker"
+P11_BATCH_SIZE = 5
+P13_BUCKET = "fundamento-lab-p13-docs"
+P13_QUEUE = "fundamento-lab-p13-ingestion-queue"
+P13_DLQ = "fundamento-lab-p13-ingestion-dlq"
+P13_WORKER = "fundamento-lab-p13-ingestion-worker"
+P13_BATCH_SIZE = 1
+P14_BUCKET = "fundamento-lab-p14-docs"
+P14_ROUTER = "fundamento-lab-p14-index-router"
+SQS_MAX_CONCURRENCY = 2
+DOCUMENT_HEADS = "fundamento-lab-document-heads"
+INDEX = "fundamento-lab-index"

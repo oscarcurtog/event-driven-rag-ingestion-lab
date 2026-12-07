@@ -1,0 +1,11 @@
+Comandos ejecutados:
+.venv/bin/ruff check src scripts tests
+.venv/bin/ruff format --check src scripts tests
+.venv/bin/python -m pytest -m 'not integration' -q
+.venv/bin/python -m pytest -q
+
+Resultados:
+All checks passed!
+33 files already formatted
+26 passed, 3 deselected in 0.27s
+29 passed in 0.95s

@@ -1,0 +1,7 @@
+sys.executable=<lab-root>/.venv/bin/python; Python=3.12.14
+boto3=1.44.7
+Docker=disponible
+LocalStack=2026.10.8 edition=pro persistence=disabled
+STS Account=000000000000
+un repositorio privado adyacente: estado git sin cambios durante preflight; entradas preexistentes=60 (solo lectura)
+Bucket=fundamento-lab-docs disponible (creación idempotente)

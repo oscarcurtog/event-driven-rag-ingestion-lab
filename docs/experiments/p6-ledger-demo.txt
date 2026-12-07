@@ -1,0 +1,17 @@
+sys.executable=<lab-root>/.venv/bin/python; Python=3.12.14
+boto3=1.44.7
+Docker=disponible
+LocalStack=2026.10.8 edition=pro persistence=disabled
+STS Account=000000000000
+un repositorio privado adyacente: estado git sin cambios durante preflight; entradas preexistentes=60 (solo lectura)
+Ledger=fundamento-lab-ingestion-state estado=ACTIVE
+Contendientes concurrentes=20; locks adquiridos=1; bloqueados=19
+Recuperación tras lease expirado=ACQUIRED
+Finalización del propietario obsoleto=RECHAZADA
+Ledger carrera: status=COMPLETED attempt_count_app=2
+S3 subida Bucket=fundamento-lab-docs Key=incoming/p6-ledger-d85be6c8d32541c4929bb694abf78a1a.pdf; ETag="99b1f88007f4338f201e145a76c04cd4"
+Primera invocación Lambda={'processed': 1, 'duplicates': 0}
+Duplicado con otro MessageId={'processed': 0, 'duplicates': 1}
+Ledger documento: status=COMPLETED attempt_count_app=1 identity_basis=etag_fallback
+Evento S3 original consumido por ESM como duplicado=True
+Cola final visible=0 in-flight=0; ESM=Enabled

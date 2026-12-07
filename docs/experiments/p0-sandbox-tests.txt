@@ -1,0 +1,5 @@
+ss.....................                                                  [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/integration/test_s3.py:13: LocalStack no responde: integración NO verificada
+SKIPPED [1] tests/integration/test_s3.py:23: LocalStack no responde: integración NO verificada
+21 passed, 2 skipped in 0.25s

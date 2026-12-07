@@ -1,0 +1,40 @@
+Comando:
+.venv/bin/python -m scripts.p8_demo
+
+Preflight:
+sys.executable=<lab-root>/.venv/bin/python; Python=3.12.14
+boto3=1.44.7
+Docker=disponible
+LocalStack=2026.10.8 edition=pro persistence=disabled
+STS Account=000000000000
+un repositorio privado adyacente: estado git sin cambios durante preflight; entradas preexistentes=61 (solo lectura)
+
+Configuración del experimento:
+Bucket: fundamento-lab-p8-docs
+QueueArn: arn:aws:sqs:us-east-1:000000000000:fundamento-lab-p8-ingestion-queue
+Evento: s3:ObjectCreated:*
+Filtro: prefix=incoming/; suffix=.pdf
+Lambda=fundamento-lab-p8-ingestion-worker
+Event Source Mapping: BatchSize=1; MaximumConcurrency=2
+Function timeout=5s; SQS VisibilityTimeout=30s
+run_id=f1359532
+
+Observaciones visibles:
+Pausa solicitada con una invocación en vuelo: Disabled; cola={'visible': 0, 'in_flight': 1}
+La invocación iniciada antes de la pausa terminó; SQS confirmó su mensaje.
+CONTROL NEGATIVO: circuit=OPEN; mapping=Enabled; DLQ=4 (+4); outage_documents=4
+Mapping pausado antes del backlog: state=Disabled; cola={'visible': 0, 'in_flight': 0}
+PAUSA: mensajes pendientes=200; in_flight=0; tiempo desde primera subida=2s; desde confirmar backlog completo=1s; retención=345600s; DLQ sin incremento
+Probe HALF_OPEN exitoso: circuit=CLOSED; una Lambda invocada; backlog en SQS=200 (el mensaje del probe sigue en cola)
+RECUPERACIÓN: mapping reanudado con MaximumConcurrency=2 para drenar gradualmente
+RESULTADO: backlog COMPLETED=200/200; cola={'visible': 0, 'in_flight': 0}; DLQ durante pausa/recuperación sin incremento; mapping=Enabled
+
+Alcance:
+LocalStack 2026.10.8, cuenta simulada 000000000000; credenciales ficticias test/test.
+No se llamó a AWS real ni a un proveedor real de embeddings. Los vectores son MOCK_VECTOR.
+La cola DLQ P8 empezó vacía y terminó con 4 mensajes del control negativo. No se borraron.
+Estado final: mapping principal Enabled; cola principal visible=0/in_flight=0; DLQ principal=19.
+Mapping P8 Enabled; cola P8 visible=0/in_flight=0; DLQ P8=4.
+Durante tentativas iniciales antes del aislamiento, el worker principal se redeplegó y
+mensajes antiguos de su cola siguieron a DLQ: total registrado pasó de 12 tras P7 a 19.
+No se borraron esos mensajes. La ejecución final exitosa usó solo recursos `fundamento-lab-p8-*`.

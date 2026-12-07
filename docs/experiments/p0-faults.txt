@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- <lab-root>/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: <lab-root>
+configfile: pytest.ini
+collecting ... collected 21 items / 7 deselected / 14 selected
+
+tests/unit/test_safety.py::test_ft002_rejects_before_boto3[https://s3.amazonaws.com] PASSED [  7%]
+tests/unit/test_safety.py::test_ft002_rejects_before_boto3[http://localhost:80] PASSED [ 14%]
+tests/unit/test_safety.py::test_ft002_rejects_before_boto3[http://localhost:4567] PASSED [ 21%]
+tests/unit/test_safety.py::test_ft002_rejects_before_boto3[http://localhost] PASSED [ 28%]
+tests/unit/test_safety.py::test_ft002_rejects_before_boto3[http://10.0.0.5:4566] PASSED [ 35%]
+tests/unit/test_safety.py::test_ft002_rejects_before_boto3[http://x.localhost.localstack.cloud:4566] PASSED [ 42%]
+tests/unit/test_safety.py::test_ft002_rejects_before_boto3[http://test:secret@localhost:4566] PASSED [ 50%]
+tests/unit/test_safety.py::test_ft002_rejects_before_boto3[http://localhost:4566/path] PASSED [ 57%]
+tests/unit/test_safety.py::test_ft002_rejects_before_boto3[http://localhost:4566?token=secret] PASSED [ 64%]
+tests/unit/test_safety.py::test_ft002_rejects_before_boto3[http://localhost:4566#secret] PASSED [ 71%]
+tests/unit/test_safety.py::test_ft002_rejects_before_boto3[http://[broken] PASSED [ 78%]
+tests/unit/test_safety.py::test_ft008_no_mutation PASSED                 [ 85%]
+tests/unit/test_safety.py::test_ft001_preflight_unavailable PASSED       [ 92%]
+tests/unit/test_safety.py::test_ft004_wrong_interpreter PASSED           [100%]
+
+======================= 14 passed, 7 deselected in 0.13s =======================

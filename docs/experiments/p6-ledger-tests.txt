@@ -1,0 +1,6 @@
+Comando: .venv/bin/python -m pytest tests/integration/test_ledger.py -q
+Resultado: 2 passed in 1.23s
+
+Cobertura: 20 adquisiciones condicionales simultáneas (1 propietario, 19 IN_PROGRESS),
+COMPLETED idempotente, lease expirado recuperable y finalización del owner obsoleto rechazada.
+Las tablas fueron temporales fundamento-lab-p6-test-* y se borraron con guard.

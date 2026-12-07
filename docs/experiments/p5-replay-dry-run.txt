@@ -1,0 +1,14 @@
+Comando: .venv/bin/python -m scripts.replay_dlq --dry-run --max-messages 3
+Resultado: exit 0; 3 mensajes inspeccionados y dejados visibles. No reenviados ni borrados.
+
+Mensaje 1: Key=incoming/poison-1959120c945749438c38c54dcf321ef8.pdf; ApproximateReceiveCount=7;
+objeto S3 no existe; replayable=false.
+
+Mensaje 2: Key=incoming/poison-732a0383e70b42349000cf0612e71586.pdf; ApproximateReceiveCount=6;
+ETag coincide; replayable=true.
+
+Mensaje 3: Key=incoming/poison-d4d77a91f25a486288681f70449cb1a1.pdf; ApproximateReceiveCount=5;
+ETag coincide; replayable=true.
+
+El dry-run recibe el mensaje temporalmente y restablece VisibilityTimeout=0; SQS incrementa
+ApproximateReceiveCount aunque no haya replay.

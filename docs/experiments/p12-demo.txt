@@ -1,0 +1,47 @@
+sys.executable=<lab-root>/.venv/bin/python; Python=3.12.14
+boto3=1.44.7
+Docker=disponible
+LocalStack=2026.10.8 edition=pro persistence=disabled
+STS Account=000000000000
+un repositorio privado adyacente: estado git sin cambios durante preflight; entradas preexistentes=61 (solo lectura)
+{
+  "ac11_counterexample_snapshot": {
+    "dlq_messages_visible": 200,
+    "docs_completed_unique": 800,
+    "docs_failed": 0,
+    "docs_indexed_unique": 800,
+    "indexing_lag_seconds": null,
+    "indexing_lag_slo_seconds": 120,
+    "lambda_errors": 0,
+    "reasons": [
+      "DLQ_NOT_EMPTY"
+    ],
+    "scenario": "SYNTHETIC_AC11: 1,000 unique docs; 800 indexed; 200 in DLQ",
+    "sqs_messages_not_visible": 0,
+    "sqs_messages_visible": 0,
+    "sqs_oldest_age_seconds": 0,
+    "status": "INCOMPLETE"
+  },
+  "demo_bucket": "fundamento-lab-p12-5bdb3642",
+  "note": "El escenario AC-11 es un snapshot sint\u00e9tico; no se cargaron 1.000 objetos.",
+  "reconciliation_observed_in_localstack": {
+    "completed_without_index": [
+      "incoming/completed-without-index.pdf"
+    ],
+    "missing_ledger": [
+      "incoming/no-ledger.pdf"
+    ],
+    "not_completed": [
+      {
+        "key": "incoming/retryable.pdf",
+        "status": "RETRYABLE"
+      }
+    ],
+    "orphan_index_receipts": [],
+    "reconciled_objects": 1,
+    "source_objects": 4,
+    "source_revision_mismatch": [],
+    "status": "INCOMPLETE"
+  },
+  "seeded_documents": 4
+}

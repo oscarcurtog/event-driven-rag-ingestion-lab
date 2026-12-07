@@ -1,0 +1,72 @@
+EE                                                                       [100%]
+==================================== ERRORS ====================================
+___________________ ERROR at setup of test_s3_identity_demo ____________________
+
+    @pytest.fixture(scope="session", autouse=True)
+    def localstack_available():
+        try:
+>           check_health()
+
+tests/integration/conftest.py:10: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+scripts/preflight.py:42: in check_health
+    validate_endpoint(ENDPOINT_URL)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+endpoint_url = 'https://s3.amazonaws.com'
+
+    def validate_endpoint(endpoint_url: str) -> None:
+        try:
+            url = urlsplit(endpoint_url)
+            allowed = (
+                url.scheme == "http"
+                and url.netloc in ALLOWED_AUTHORITIES
+                and url.path in ("", "/")
+                and not url.query
+                and not url.fragment
+            )
+        except ValueError:
+            allowed = False
+        if not allowed:
+            # No reflejar URL: podría contener credenciales.
+>           raise NotLocalStackError("Endpoint rechazado: use un host:puerto LocalStack permitido.")
+E           ingestion_lab.aws_clients.NotLocalStackError: Endpoint rechazado: use un host:puerto LocalStack permitido.
+
+src/ingestion_lab/aws_clients.py:38: NotLocalStackError
+__________ ERROR at setup of test_concurrent_creation_and_pagination ___________
+
+    @pytest.fixture(scope="session", autouse=True)
+    def localstack_available():
+        try:
+>           check_health()
+
+tests/integration/conftest.py:10: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+scripts/preflight.py:42: in check_health
+    validate_endpoint(ENDPOINT_URL)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+endpoint_url = 'https://s3.amazonaws.com'
+
+    def validate_endpoint(endpoint_url: str) -> None:
+        try:
+            url = urlsplit(endpoint_url)
+            allowed = (
+                url.scheme == "http"
+                and url.netloc in ALLOWED_AUTHORITIES
+                and url.path in ("", "/")
+                and not url.query
+                and not url.fragment
+            )
+        except ValueError:
+            allowed = False
+        if not allowed:
+            # No reflejar URL: podría contener credenciales.
+>           raise NotLocalStackError("Endpoint rechazado: use un host:puerto LocalStack permitido.")
+E           ingestion_lab.aws_clients.NotLocalStackError: Endpoint rechazado: use un host:puerto LocalStack permitido.
+
+src/ingestion_lab/aws_clients.py:38: NotLocalStackError
+=========================== short test summary info ============================
+ERROR tests/integration/test_s3.py::test_s3_identity_demo - ingestion_lab.aws...
+ERROR tests/integration/test_s3.py::test_concurrent_creation_and_pagination
+21 deselected, 2 errors in 0.11s

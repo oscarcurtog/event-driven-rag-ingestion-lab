@@ -1,0 +1,8 @@
+Observación real LocalStack Pro 2026.10.8
+SQS mensaje de fallo: MessageId=1b4bbb7c-3fbe-47ba-bd6f-5fc1fa5ffb8b Key=incoming/auto-retry-probe-ecb87be2a48b4a7285cc9786526c996c.pdf
+LAMBDA FALLÓ #1: {"attempt_id": "712db8ac-9037-4c8d-ac42-f7ef9402fc04", "bucket": "fundamento-lab-docs", "error_type": "NoSuchKey", "event_id": "1b4bbb7c-3fbe-47ba-bd6f-5fc1fa5ffb8b", "key": "incoming/auto-retry-probe-ecb87be2a48b4a7285cc9786526c996c.pdf", "status": "processing_failed"}
+LAMBDA FALLÓ #2: {"attempt_id": "f70e063e-e15d-4486-a222-5511ef11bad1", "bucket": "fundamento-lab-docs", "error_type": "NoSuchKey", "event_id": "1b4bbb7c-3fbe-47ba-bd6f-5fc1fa5ffb8b", "key": "incoming/auto-retry-probe-ecb87be2a48b4a7285cc9786526c996c.pdf", "status": "processing_failed"}
+Mismo MessageId; attempt_id distintos=True
+Mapping pausado tras segundo fallo para impedir más reintentos sin DLQ.
+SQS volvió a entregar MessageId=1b4bbb7c-3fbe-47ba-bd6f-5fc1fa5ffb8b; ApproximateReceiveCount=3
+Mensaje sintético borrado con ReceiptHandle actual; mapping reactivado.

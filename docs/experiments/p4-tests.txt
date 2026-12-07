@@ -1,0 +1,8 @@
+$ .venv/bin/ruff check lambda src scripts tests
+All checks passed!
+$ .venv/bin/ruff format --check lambda src scripts tests
+30 files already formatted
+$ .venv/bin/python -m pytest -q
+........................                                                 [100%]
+24 passed in 1.31s
+Estado final: Event Source Mapping Enabled; SQS visible=0, in_flight=0.

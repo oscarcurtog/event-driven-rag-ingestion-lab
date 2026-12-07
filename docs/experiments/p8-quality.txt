@@ -1,0 +1,21 @@
+$ .venv/bin/ruff check .
+All checks passed!
+
+$ .venv/bin/ruff format --check .
+49 files already formatted
+
+$ .venv/bin/pytest -q
+......................................................                   [100%]
+54 passed in 9.31s
+
+$ .venv/bin/python -m scripts.preflight
+sys.executable=<lab-root>/.venv/bin/python; Python=3.12.14
+boto3=1.44.7
+Docker=disponible
+LocalStack=2026.10.8 edition=pro persistence=disabled
+STS Account=000000000000
+un repositorio privado adyacente: estado git sin cambios durante preflight; entradas preexistentes=61 (solo lectura)
+
+$ .venv/bin/python -m scripts.bootstrap
+PASS; LocalStack validado; recursos P8 fundamento-lab-p8-docs, fundamento-lab-p8-ingestion-queue,
+fundamento-lab-p8-ingestion-dlq creados/reutilizados; no se enviaron mensajes ni se borraron datos.

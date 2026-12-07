@@ -1,0 +1,26 @@
+sys.executable=<lab-root>/.venv/bin/python; Python=3.12.14
+boto3=1.44.7
+Docker=disponible
+LocalStack=2026.10.8 edition=pro persistence=disabled
+STS Account=000000000000
+un repositorio privado adyacente: estado git sin cambios durante preflight; entradas preexistentes=60 (solo lectura)
+{
+  "Bucket": "fundamento-lab-docs",
+  "QueueName": "fundamento-lab-ingestion-queue",
+  "QueueUrl": "http://sqs.us-east-1.localhost.localstack.cloud:4566/000000000000/fundamento-lab-ingestion-queue",
+  "QueueArn": "arn:aws:sqs:us-east-1:000000000000:fundamento-lab-ingestion-queue",
+  "Attributes": {
+    "CreatedTimestamp": "1795188581",
+    "DelaySeconds": "0",
+    "LastModifiedTimestamp": "1795188581",
+    "MaximumMessageSize": "1048576",
+    "MessageRetentionPeriod": "345600",
+    "QueueArn": "arn:aws:sqs:us-east-1:000000000000:fundamento-lab-ingestion-queue",
+    "ReceiveMessageWaitTimeSeconds": "0",
+    "VisibilityTimeout": "2",
+    "SqsManagedSseEnabled": "true",
+    "ApproximateNumberOfMessages": "0",
+    "ApproximateNumberOfMessagesDelayed": "0",
+    "ApproximateNumberOfMessagesNotVisible": "0"
+  }
+}

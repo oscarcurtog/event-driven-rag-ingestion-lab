@@ -1,0 +1,16 @@
+sys.executable=<lab-root>/.venv/bin/python; Python=3.12.14
+boto3=1.44.7
+Docker=disponible
+LocalStack=2026.10.8 edition=pro persistence=disabled
+STS Account=000000000000
+un repositorio privado adyacente: estado git sin cambios durante preflight; entradas preexistentes=60 (solo lectura)
+SEND QueueName=fundamento-lab-ingestion-queue QueueUrl=http://sqs.us-east-1.localhost.localstack.cloud:4566/000000000000/fundamento-lab-ingestion-queue QueueArn=arn:aws:sqs:us-east-1:000000000000:fundamento-lab-ingestion-queue
+SEND MessageId=5f740dec-b28b-4dfe-a739-8ecd0540f363 Body={synthetic,bucket,key,event_type}
+RECEIVE #1 MessageId=5f740dec-b28b-4dfe-a739-8ecd0540f363 ReceiptHandle=ZWI0NTE5NjQtMzhmZi00NTg3LWExOWMtMDQ0OTBjZmYzMjE4IGFybjphd3M6c3FzOnVzLWVhc3QtMTowMDAwMDAwMDAwMDA6ZnVuZGFtZW50by1sYWItaW5nZXN0aW9uLXF1ZXVlIDVmNzQwZGVjLWIyOGItNGRmZS1hNzM5LThlY2QwNTQwZjM2MyAxNzk1MTg4NjMyLjg3MTY3OTg=
+BODY #1 {"bucket": "fundamento-lab-docs", "event_type": "ObjectCreated:Put", "key": "incoming/contrato_000001.pdf", "synthetic": true}
+DURING_VISIBILITY messages=0 (esperado 0)
+REDELIVERY MessageId=5f740dec-b28b-4dfe-a739-8ecd0540f363 receive_count=2 
+RECEIPT_HANDLE_NUEVO=True
+DELETE con ReceiptHandle #2; mensajes restantes=0
+ACK=delete_message explícito; la cola guarda metadatos, el PDF permanece en S3
+MessageRetentionPeriod=345600s (4 días; observado, expiración no esperada en esta práctica)

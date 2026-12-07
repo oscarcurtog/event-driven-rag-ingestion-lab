@@ -1,0 +1,16 @@
+sys.executable=<lab-root>/.venv/bin/python; Python=3.12.14
+boto3=1.44.7
+Docker=disponible
+LocalStack=2026.10.8 edition=pro persistence=disabled
+STS Account=000000000000
+un repositorio privado adyacente: estado git sin cambios durante preflight; entradas preexistentes=60 (solo lectura)
+PDF corrupto existente Bucket=fundamento-lab-docs Key=incoming/poison-d4d77a91f25a486288681f70449cb1a1.pdf
+Subida correcta Bucket=fundamento-lab-docs Key=incoming/p5-good-e7bcf5ba409c4e52a96adda953c96fdc.pdf
+RedrivePolicy maxReceiveCount=3; VisibilityTimeout=30s
+Esperando PDF bueno procesado y PDF corrupto en DLQ (hasta 150s)...
+PDF correcto procesado por Lambda=True
+Fallo permanente registrado en logs=True
+Mensajes visibles en DLQ=3
+DLQ MessageId=77779e6b-2c85-49a6-a437-8fb4e43d34d8 Key=incoming/poison-d4d77a91f25a486288681f70449cb1a1.pdf
+DLQ attributes: {'SenderId': '000000000000', 'SentTimestamp': '1795261699921', 'ApproximateReceiveCount': '4', 'DeadLetterQueueSourceArn': 'arn:aws:sqs:us-east-1:000000000000:fundamento-lab-ingestion-queue', 'ApproximateFirstReceiveTimestamp': '1795261801850'}
+DLQ inicial=2; final=3; mensaje conservado y visible para inspección.

@@ -1,0 +1,7 @@
+Comando: .venv/bin/python -m scripts.p11_demo
+Resultado: FAIL (comprobación adicional del 2026-12-05; no sustituye evidencia anterior)
+Esperado por la demo: intentos [1,1,1,3,1]
+Observado por LocalStack: [1,1,1,3,2]
+La lectura posterior de DynamoDB encontró cuatro recibos de índice para los cuatro PDFs
+válidos. No se atribuye causa a la entrega extra sin más evidencia. Esta ejecución no se
+cuenta como PASS de P11 ni de P12.

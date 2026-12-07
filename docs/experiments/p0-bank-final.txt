@@ -1,0 +1,3 @@
+git --no-optional-locks status --porcelain=v1: mismo estado agregado que inspección inicial
+2 entradas sin versionar preexistentes; ningún cambio en archivos rastreados.
+No certifica bytes de archivos ignorados o sin versionar.

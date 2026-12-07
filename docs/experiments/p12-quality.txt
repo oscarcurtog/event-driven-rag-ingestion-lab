@@ -1,0 +1,10 @@
+Fecha: 2026-12-05
+Entorno: Python 3.12.14, boto3 1.44.7, LocalStack Pro 2026.10.8, cuenta simulada 000000000000
+.venv/bin/ruff check .: PASS
+.venv/bin/ruff format --check .: PASS
+.venv/bin/pytest -q: 72 passed, 0 skipped
+.venv/bin/python -m scripts.bootstrap: PASS
+.venv/bin/python -m scripts.p12_demo: PASS
+.venv/bin/python -m scripts.reconcile: PASS; current main bucket status INCOMPLETE (expected
+observed state: 557 source objects; 22 DLQ visible; receipts absent for prior phases)
+AWS real: no calls

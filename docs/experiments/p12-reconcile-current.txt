@@ -1,0 +1,123 @@
+sys.executable=<lab-root>/.venv/bin/python; Python=3.12.14
+boto3=1.44.7
+Docker=disponible
+LocalStack=2026.10.8 edition=pro persistence=disabled
+STS Account=000000000000
+un repositorio privado adyacente: estado git sin cambios durante preflight; entradas preexistentes=61 (solo lectura)
+{
+  "business_metric_coverage": {
+    "active_unique": "NOT_COLLECTED: current heads table is a sequencer watermark, not an active-index registry",
+    "completed_unique": 549,
+    "deleted": "NOT_COLLECTED: tombstones live in the P10 mock index, outside the worker ledger",
+    "discovered_unique": 553,
+    "failed_unique": 4,
+    "freshness_lag": "NOT_COLLECTED: index receipts have timestamps but the source inventory has no durable event time",
+    "indexed_unique_with_receipt": 0,
+    "skipped_duplicate": "NOT_COLLECTED: duplicate acknowledgements are logged, not durably counted"
+  },
+  "dashboard": {
+    "dlq_messages_visible": 22,
+    "docs_completed_unique": 549,
+    "docs_failed": 4,
+    "docs_indexed_unique": 0,
+    "indexing_lag_seconds": 68,
+    "indexing_lag_slo_seconds": 120,
+    "lambda_errors": null,
+    "reasons": [
+      "DLQ_NOT_EMPTY",
+      "LEDGER_INDEX_MISMATCH",
+      "DOCUMENT_FAILURES"
+    ],
+    "sqs_messages_not_visible": 0,
+    "sqs_messages_visible": 0,
+    "sqs_oldest_age_seconds": null,
+    "status": "INCOMPLETE"
+  },
+  "embedding_mock_metrics": {
+    "in_flight_reservations": 0,
+    "latency_p50_ms": 101,
+    "latency_p95_ms": 105,
+    "latency_sample_count": 552,
+    "max_requests_in_simulated_minute": 100,
+    "throttled": 1,
+    "total_requests": 553
+  },
+  "failure_hotspots_by_key_prefix": {
+    "incoming": 4
+  },
+  "indexing_lag": {
+    "definition": "created_at del primer intento hasta completed_at; m\u00e1ximo observado",
+    "max_seconds": 68,
+    "sample_count": 549
+  },
+  "metrics_source": {
+    "lambda_metrics": "NOT_COLLECTED: LocalStack Lambda metrics are not represented as AWS CloudWatch metrics here",
+    "ledger_and_index_receipts": "Exact DynamoDB scan at observation time",
+    "sqs": "Approximate SQS counts; oldest-age metric is null if LocalStack rejects the attribute"
+  },
+  "reconciliation": {
+    "completed_without_index": {
+      "count": 546,
+      "sample_key_sha256": [
+        "d07e5dfe514adbc2a9c9817e4cfda5f2651e85274f234da61661713ecd1ece7d",
+        "5437a60cddaffbc73f6688c7631eb69f75b42b7356ae8a8fdb9ee1cbb4676a6b",
+        "60140cb8fe083ec7703467fc00bdc74576ba0c84fc59a66b2a366a7078441fb8",
+        "6e4ad9fb34b21d73b8f036f74c2fb2d75d1f37f4bc5e17a0c4faa945617b81ad",
+        "da437c362dede31bc7ff41f79448b35831104a77005fa9edd40f3cb11f797115",
+        "91d8fd42582532e765d4a53f0b28c6c23c2b79d1bc3e8e7972add03e7822df2a",
+        "d2439544a8d692d8b1a595ae9fbd1c5321829e8960b5f183bdf5cdc10fc5b411",
+        "92f971f287c74c71382e20d148e4bbb468dc5b4db68890d9a8a810cd3be1e4b8",
+        "f41d5041b5cb338344eb3551bf6b0992576ebce501c24b18c70110d1d232bcdd",
+        "1ec007e628ee69ab76cea47611310b4fa6d350625a7cb1a6b636b6ca19933f36"
+      ]
+    },
+    "missing_ledger": {
+      "count": 7,
+      "sample_key_sha256": [
+        "d86ecf356937928578c2c77e0800a773af693d0364418eeae7943dd5a99205a0",
+        "0082d5f729d933a0f6393c6bec94f2ead246ec7d763f37e1f8e7c63f53da7fb6",
+        "2bb715176de4c57a4dde26b6c093ccd117d6638604d67bc3829ac74e4a5ddb7a",
+        "165cbf0d178abfe52958aecd53f11f3eb21cb59f91490803015217af38e59631",
+        "26d30ed7a560db6337ae2afe6868c1a32add004775f9c2fc20af14149b2cc251",
+        "3c5aa061caaffc396debad92f340b3a11a1a4d2eb0bf81e9b1612b3e97f7486d",
+        "0b8211e0502402cca80a16b726ea520b434501bbe5cee1e6a7c7db89d3323412"
+      ]
+    },
+    "not_completed": {
+      "count": 4,
+      "sample": [
+        {
+          "key_sha256": "8f8e989db95323645a7dde162165d9aa5a94c0349ec94714f35c6c830268db41",
+          "status": "RETRYABLE"
+        },
+        {
+          "key_sha256": "ef58fe183e52405e543219ef0020daeb8787b33900c8ec346aef7fb9263e82c6",
+          "status": "RETRYABLE"
+        },
+        {
+          "key_sha256": "0cfc94997c0d2c803cbcbedd685d3b705dfce65e2d27e53a8b8ca363cd9cf6f8",
+          "status": "RETRYABLE"
+        },
+        {
+          "key_sha256": "b33c49fbc4470c6a856083c1ce4ab59cc4fff505187c32e55513bc01b975deb5",
+          "status": "RETRYABLE"
+        }
+      ]
+    },
+    "orphan_index_receipts": {
+      "count": 0,
+      "sample": []
+    },
+    "reconciled_objects": 0,
+    "source_objects": 557,
+    "source_revision_mismatch": {
+      "count": 0,
+      "sample_key_sha256": []
+    },
+    "status": "INCOMPLETE"
+  },
+  "scope": {
+    "bucket": "fundamento-lab-docs",
+    "prefix": "incoming"
+  }
+}
